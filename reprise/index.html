@@ -33,15 +33,14 @@
   html { -webkit-text-size-adjust: 100%; }
   body { margin: 0; background: var(--paper); color: var(--ink); font: 19px/1.65 "IBM Plex Serif", Georgia, serif; }
 
-  /* hero */
-  .hero { position: relative; background: #0e1433; color: #f4efe3; overflow: hidden; }
-  .hero svg.scene { display: block; width: 100%; height: clamp(420px, 62vw, 640px); }
-  .hero .titles { position: absolute; left: 0; right: 0; top: 0; padding: clamp(40px, 8vw, 88px) 22px 0; max-width: 1060px; margin: 0 auto; }
-  .hero h1 { font: 400 clamp(56px, 11vw, 118px)/0.9 "IM Fell English SC", Georgia, serif; margin: 0; letter-spacing: 0.01em; text-shadow: 0 3px 0 rgba(0,0,0,.35); }
-  .hero h1 small { display: block; font-size: 0.42em; letter-spacing: 0.18em; color: #e6c56a; margin-bottom: 6px; }
-  .hero .tagline { font: italic 400 clamp(20px, 2.6vw, 28px)/1.3 "IM Fell English", Georgia, serif; color: #d9d3c2; margin: 16px 0 0; }
+  /* masthead */
+  .mast { max-width: 700px; margin: 0 auto; padding: clamp(56px, 10vw, 110px) 22px 0; }
+  .mast .kicker { font: 400 20px/1 "IM Fell English SC", Georgia, serif; letter-spacing: 0.22em; color: var(--red); margin: 0 0 10px; }
+  .mast h1 { font: 400 clamp(72px, 17vw, 150px)/0.85 "IM Fell English SC", Georgia, serif; margin: 0; }
+  .mast .tagline { font: italic 400 clamp(20px, 2.6vw, 26px)/1.3 "IM Fell English", Georgia, serif; color: var(--soft); margin: 22px 0 0; }
+  .mast hr { border: 0; border-top: 3px double var(--ink); margin: 36px 0 0; }
 
-  main { max-width: 700px; margin: 0 auto; padding: 64px 22px 96px; }
+  main { max-width: 700px; margin: 0 auto; padding: 44px 22px 96px; }
   .wide { margin-left: -70px; margin-right: -70px; }
   @media (max-width: 860px) { .wide { margin-left: 0; margin-right: 0; } }
 
@@ -115,51 +114,20 @@
 </head>
 <body>
 
-<header class="hero">
-<svg class="scene" viewBox="0 0 1200 640" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-  <rect width="1200" height="640" fill="#0e1433"/>
-  <rect y="230" width="1200" height="410" fill="#151c45"/>
-  <rect y="330" width="1200" height="310" fill="#1c2556"/>
-  <g fill="#f4efe3">
-    <circle cx="80" cy="60" r="1.6"/><circle cx="190" cy="130" r="1.2"/><circle cx="320" cy="40" r="1.8"/><circle cx="460" cy="110" r="1.1"/>
-    <circle cx="560" cy="30" r="1.5"/><circle cx="640" cy="150" r="1.2"/><circle cx="760" cy="70" r="1.7"/><circle cx="840" cy="180" r="1.1"/>
-    <circle cx="1100" cy="60" r="1.6"/><circle cx="1160" cy="190" r="1.3"/><circle cx="1040" cy="210" r="1"/><circle cx="260" cy="210" r="1.2"/>
-    <circle cx="400" cy="250" r="1"/><circle cx="700" cy="250" r="1.3"/><circle cx="130" cy="280" r="1"/>
-  </g>
-  <circle cx="1010" cy="120" r="54" fill="#efe6c4"/>
-  <circle cx="992" cy="104" r="10" fill="#e0d6ad"/><circle cx="1028" cy="138" r="7" fill="#e0d6ad"/>
-  <!-- mountain -->
-  <polygon points="640,640 840,290 880,270 930,282 1120,640" fill="#3a2f45"/>
-  <polygon points="840,290 880,270 930,282 900,640 760,640" fill="#4a3c55"/>
-  <polygon points="880,270 905,262 930,282" fill="#5a2a2a"/>
-  <ellipse cx="885" cy="258" rx="92" ry="20" fill="none" stroke="#c9c2d8" stroke-width="7" opacity="0.75"/>
-  <!-- castle -->
-  <g fill="#0b0f24">
-    <rect x="150" y="380" width="160" height="120"/>
-    <rect x="140" y="330" width="34" height="170"/><polygon points="136,330 157,290 178,330"/>
-    <rect x="286" y="340" width="34" height="160"/><polygon points="282,340 303,300 324,340"/>
-    <rect x="205" y="300" width="50" height="200"/><polygon points="200,300 230,240 260,300"/>
-    <rect x="224" y="330" width="12" height="18" fill="#e6c56a"/>
-  </g>
-  <!-- hills -->
-  <polygon points="0,520 140,460 300,490 470,440 640,500 800,470 980,510 1200,460 1200,640 0,640" fill="#1d3a2f"/>
-  <polygon points="0,560 210,520 380,555 560,515 760,560 960,530 1200,560 1200,640 0,640" fill="#24493a"/>
-  <polygon points="0,600 260,575 520,605 780,580 1020,605 1200,590 1200,640 0,640" fill="#2d5845"/>
-  <polygon points="260,575 300,640 220,640" fill="#285040"/><polygon points="780,580 840,640 730,640" fill="#285040"/>
-</svg>
-<div class="titles">
-  <h1><small>Zelda 64</small>Reprise</h1>
-  <p class="tagline">The Ocarina of Time that almost was.</p>
-</div>
+<header class="mast">
+<p class="kicker">Zelda 64</p>
+<h1>Reprise</h1>
+<p class="tagline">The Ocarina of Time that almost was.</p>
+<hr>
 </header>
 
 <main>
 
-<p class="opener">For the longest time I thought Ocarina of Time couldn't be improved.</p>
+<p class="opener">For the longest time I thought Ocarina of Time couldn't be <em>fundamentally</em> improved. It's just that good.</p>
 
 <p>Then I fell down a rabbit hole into its development. A Spaceworld '97 prototype, the iQue source leak with dated developer commits, and decades of fan research all point to the same thing: a bigger game that got trimmed under deadline.</p>
 
-<p>Reprise is a Ship of Harkinian mod that asks what OoT looks like with two more years in the oven, and then builds it.</p>
+<p>Reprise is a Ship of Harkinian mod that asks what OoT looks like with one more year in the oven, and then builds it.</p>
 
 <h2>What got cut</h2>
 
