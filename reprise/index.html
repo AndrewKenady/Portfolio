@@ -111,12 +111,19 @@
 
   .new { font: 600 11px/1 "IBM Plex Mono", monospace; letter-spacing: 0.1em; text-transform: uppercase; color: var(--red); border: 1.5px solid var(--red); padding: 3px 6px 2px; margin-left: 8px; vertical-align: 2px; white-space: nowrap; }
   .new.solid { background: var(--red); color: #fff; }
+  .cut { font: 600 11px/1 "IBM Plex Mono", monospace; letter-spacing: 0.1em; text-transform: uppercase; background: var(--red); color: #fff; padding: 4px 7px 3px; white-space: nowrap; }
   .scene-card { margin: 34px 0; padding-left: 20px; border-left: 4px solid var(--c, var(--ink)); }
   .scene-card h3 { margin-top: 0; color: var(--c, var(--ink)); }
 
   .split { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
   @media (max-width: 640px) { .split { grid-template-columns: 1fr; gap: 0; } }
 
+  .soon { text-align: center; margin: 0 0 72px; }
+  .soon .kicker { font: 600 12px/1 "IBM Plex Mono", monospace; letter-spacing: 0.18em; text-transform: uppercase; color: var(--red); margin: 0 auto 14px; }
+  .soon h2 { font: 400 44px/1.1 "IM Fell English SC", Georgia, serif; margin: 0 0 14px; border: 0; padding: 0; }
+  .soon p { margin: 0 auto 24px; max-width: 30em; color: var(--soft); }
+  .soon a.follow { display: inline-block; font: 600 14px/1 "IBM Plex Mono", monospace; letter-spacing: 0.06em; color: var(--ink); text-decoration: none; border: 1.5px solid var(--ink); padding: 13px 20px 12px; }
+  .soon a.follow:hover, .soon a.follow:focus-visible { background: var(--ink); color: var(--paper); }
   footer { font-size: 15px; color: var(--faint); line-height: 1.6; }
 </style>
 </head>
@@ -158,9 +165,9 @@
     <tr><td>Fire</td><td>A fire spell</td><td>Became Din's Fire</td></tr>
     <tr><td>Wind (now Forest)</td><td>Warped you out of danger</td><td>Became Farore's Wind</td></tr>
     <tr><td>Shadow</td><td>Darkness that hid you from enemies</td><td>Reworked into Nayru's Love</td></tr>
-    <tr><td>Ice (now Water)</td><td>Froze things solid and put out fires</td><td>Deleted</td></tr>
-    <tr><td>Spirit</td><td>Let you fly around as Navi</td><td>Deleted</td></tr>
-    <tr><td>Light</td><td>Not documented</td><td>Deleted</td></tr>
+    <tr><td>Ice (now Water)</td><td>Froze things solid and put out fires</td><td><span class="cut">Deleted</span></td></tr>
+    <tr><td>Spirit</td><td>Let you fly around as Navi</td><td><span class="cut">Deleted</span></td></tr>
+    <tr><td>Light</td><td>Lit up everything and drove off the dark</td><td><span class="cut">Deleted</span></td></tr>
   </tbody>
 </table>
 </div>
@@ -354,6 +361,13 @@
 <div class="hearts" aria-hidden="true">
   <svg viewBox="0 0 26 24"><path d="M13 23 2 12A6.5 6.5 0 0 1 13 4a6.5 6.5 0 0 1 11 8z" fill="#c8102e" stroke="#1f1b16" stroke-width="1.5"/></svg>
 </div>
+
+<section class="soon">
+  <p class="kicker">In development</p>
+  <h2>Coming soon</h2>
+  <p>Reprise is being built now. There's no release date yet. Progress and the release announcement will go up on Twitter first.</p>
+  <a class="follow" href="https://x.com/Nintendrew_" target="_blank" rel="noopener">Follow @Nintendrew_</a>
+</section>
 
 <footer>
 <p>Sources: <a href="https://docs.google.com/spreadsheets/d/1ap1vGLApFWK4uv_O-LYImodi5z3CanUCSwPtHmLbrp4/edit">OoT iQue Investigation Spreadsheet</a>, <a href="https://github.com/zeldaret/oot">zeldaret/oot</a>, <a href="https://tcrf.net/The_Legend_of_Zelda:_Ocarina_of_Time">The Cutting Room Floor</a>, <a href="https://iwataasks.nintendo.com/interviews/3ds/zelda-ocarina-of-time/1/5/">Iwata Asks</a>.</p>
