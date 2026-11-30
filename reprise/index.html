@@ -88,6 +88,8 @@
   thead th .arrow { display: block; height: 18px; margin: 0 0 6px auto; }
   td.hi { font-weight: 600; color: #fff; }
   td.zero { color: var(--faint); }
+  table.plain th, table.plain td { text-align: left; font: 16px/1.4 "IBM Plex Serif", Georgia, serif; }
+  table.plain thead th { font: 600 13px/1.3 "IBM Plex Mono", monospace; }
   .tablebox { overflow-x: auto; margin: 26px 0 10px; }
 
   ul { padding-left: 26px; margin: 0 0 24px; }
@@ -143,11 +145,28 @@
 
 <p>Darunia tells you his holds the power of the fire spirits. Saria says she'll help you as the Forest Sage. Every one of them talks like they're giving you something you can use, and then it never does anything. You get another icon on the pause screen. That always struck me as odd.</p>
 
-<p>Reading about the game's development is where it finally made sense. The medallions were usable items until a few short months before launch. Each one was a spell you equipped, and each one powered a kind of magic arrow. The 1997 prototype's text for the Fire Medallion says it outright:</p>
+<p>Reading about the game's development is where it finally made sense. The medallions were usable items until a few short months before launch. Each one was a spell you set to a C button, and each one powered its own magic arrow. Here's the Fire Medallion in a 1997 prototype:</p>
 
 <div class="textbox">You got the <span class="r">Fire Medallion</span>! Set it to <span class="b">C</span> to cast magic!</div>
 
-<p>The developer commit log shows the whole system going in, growing, and getting pulled out:</p>
+<p>Then the system was pulled apart. The spells that were finished got handed to Great Fairies under new names, and the rest were deleted:</p>
+
+<div class="tablebox">
+<table class="plain">
+  <thead><tr><th>Medallion</th><th>What it did</th><th>What happened to it</th></tr></thead>
+  <tbody>
+    <tr><td>Fire</td><td>A fire spell</td><td>Became Din's Fire</td></tr>
+    <tr><td>Wind (now Forest)</td><td>Warped you out of danger</td><td>Became Farore's Wind</td></tr>
+    <tr><td>Shadow</td><td>Darkness that hid you from enemies</td><td>Reworked into Nayru's Love</td></tr>
+    <tr><td>Ice (now Water)</td><td>Froze things solid and put out fires</td><td>Deleted</td></tr>
+    <tr><td>Spirit</td><td>Let you fly around as Navi</td><td>Deleted</td></tr>
+    <tr><td>Light</td><td>Not documented</td><td>Deleted</td></tr>
+  </tbody>
+</table>
+</div>
+<p class="note">The code still shows the seams: Din's Fire is <code>Magic_Fire</code>, Farore's Wind is <code>Magic_Wind</code>, and Nayru's Love is <code>Magic_Dark</code>.</p>
+
+<p>The arrows went the same way. Fire, Ice and Light Arrows survived, cut loose from their medallions and scattered around the map. Wind, Spirit and Shadow Arrows were deleted. The developer commit log shows the whole thing going in, growing, and coming back out:</p>
 
 <pre class="log"><span class="d">1998-02-20</span>  magic (fire, wind, ice)
 <span class="d">1998-04-15</span>  Magic_Light Magic_Dark Magic_Soul added
@@ -156,9 +175,9 @@
 <span class="d">1998-08-29</span>  <span class="k">magic, magic arrows partially deleted</span></pre>
 <p class="note">Translated commit messages from the iQue source leak.</p>
 
-<p>That last line landed 84 days before the game came out in Japan. The <code>shot_sun</code> entry is the "shoot an arrow at the sun" trick at Lake Hylia, which is how you get Fire Arrows in the final game. It went in a month before the cut, which tells you it was a patch over a hole.</p>
+<p>That last line landed 84 days before the game came out in Japan. The <code>shot_sun</code> entry is the "shoot an arrow at the sun" trick at Lake Hylia, which is how you get Fire Arrows in the final game. It went in a month before the cut, a new home for an arrow that was about to lose its medallion.</p>
 
-<p>Three spells survived as Great Fairy rewards. In the code, Din's Fire is still called <code>Magic_Fire</code>, Farore's Wind is <code>Magic_Wind</code>, and Nayru's Love is <code>Magic_Dark</code>. Ice, Light and Spirit magic were deleted, along with the Wind, Spirit and Shadow arrows.</p>
+<p>None of this was unusual for the project. Eiji Aonuma, who designed the dungeons, has talked about new items showing up after his dungeons were already built, along with instructions to make sure they didn't break anything. His reaction at the time: "Come on! Tell me that sooner!"</p>
 
 <h2>The enemies still remember</h2>
 
@@ -204,7 +223,7 @@
 
 <h2>What Reprise puts back</h2>
 
-<p>Every medallion gives you a spell and an arrow again. Where the data says what something did, that's what it does. Where it doesn't, I filled the gap with ideas Nintendo actually shipped in that era, mostly from Majora's Mask and Wind Waker.</p>
+<p>Every medallion gives you a spell and an arrow again. Where the data says what something did, I kept it or stayed close. Where it doesn't, or where a better idea came along later, I borrowed from what Nintendo actually shipped in that era, mostly Majora's Mask and Wind Waker.</p>
 
 <div class="medals">
   <div class="medal">
