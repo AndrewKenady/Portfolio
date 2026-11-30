@@ -118,6 +118,12 @@
   .split { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
   @media (max-width: 640px) { .split { grid-template-columns: 1fr; gap: 0; } }
 
+  .soon { text-align: center; margin: 0 0 72px; }
+  .soon .kicker { font: 600 12px/1 "IBM Plex Mono", monospace; letter-spacing: 0.18em; text-transform: uppercase; color: var(--red); margin: 0 0 14px; }
+  .soon h2 { font: 400 44px/1.1 "IM Fell English SC", Georgia, serif; margin: 0 0 14px; border: 0; padding: 0; }
+  .soon p { margin: 0 auto 24px; max-width: 30em; color: var(--soft); }
+  .soon a.follow { display: inline-block; font: 600 14px/1 "IBM Plex Mono", monospace; letter-spacing: 0.06em; color: var(--ink); text-decoration: none; border: 1.5px solid var(--ink); padding: 13px 20px 12px; }
+  .soon a.follow:hover, .soon a.follow:focus-visible { background: var(--ink); color: var(--paper); }
   footer { font-size: 15px; color: var(--faint); line-height: 1.6; }
 </style>
 </head>
@@ -355,6 +361,13 @@
 <div class="hearts" aria-hidden="true">
   <svg viewBox="0 0 26 24"><path d="M13 23 2 12A6.5 6.5 0 0 1 13 4a6.5 6.5 0 0 1 11 8z" fill="#c8102e" stroke="#1f1b16" stroke-width="1.5"/></svg>
 </div>
+
+<section class="soon">
+  <p class="kicker">In development</p>
+  <h2>Coming soon</h2>
+  <p>Reprise is being built now. There's no release date yet. Progress and the release announcement will go up on Twitter first.</p>
+  <a class="follow" href="https://x.com/Nintendrew_" target="_blank" rel="noopener">Follow @Nintendrew_</a>
+</section>
 
 <footer>
 <p>Sources: <a href="https://docs.google.com/spreadsheets/d/1ap1vGLApFWK4uv_O-LYImodi5z3CanUCSwPtHmLbrp4/edit">OoT iQue Investigation Spreadsheet</a>, <a href="https://github.com/zeldaret/oot">zeldaret/oot</a>, <a href="https://tcrf.net/The_Legend_of_Zelda:_Ocarina_of_Time">The Cutting Room Floor</a>, <a href="https://iwataasks.nintendo.com/interviews/3ds/zelda-ocarina-of-time/1/5/">Iwata Asks</a>.</p>
