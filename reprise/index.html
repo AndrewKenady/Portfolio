@@ -96,12 +96,13 @@
   li { margin-bottom: 10px; }
 
   /* medallions */
-  .medals { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 32px; margin: 32px 0; }
-  @media (max-width: 600px) { .medals { grid-template-columns: 1fr; } }
-  .medal { display: grid; grid-template-columns: 72px 1fr; gap: 16px; align-items: start; }
+  .medals { display: grid; gap: 26px; margin: 32px 0; }
+  .medal { display: grid; grid-template-columns: 72px 1fr; gap: 20px; align-items: start; }
   .medal svg { width: 72px; height: 72px; }
-  .medal b { font: 400 24px/1.2 "IM Fell English SC", Georgia, serif; display: block; margin-bottom: 4px; }
-  .medal span { font-size: 17px; line-height: 1.55; color: var(--soft); }
+  .medal b { font: 400 24px/1.2 "IM Fell English SC", Georgia, serif; display: block; margin-bottom: 6px; }
+  .medal span { display: grid; grid-template-columns: 64px 1fr; gap: 12px; font-size: 17px; line-height: 1.55; color: var(--soft); }
+  .medal span + span { margin-top: 2px; }
+  .medal span i { font: 600 12px/2.2 "IBM Plex Mono", monospace; font-style: normal; letter-spacing: .08em; text-transform: uppercase; color: var(--ink, inherit); }
 
   /* route */
   ol.route { list-style: none; padding: 0; margin: 32px 0; position: relative; }
@@ -230,27 +231,27 @@
 <div class="medals">
   <div class="medal">
     <svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="33" fill="#2c6f42"/><circle cx="36" cy="36" r="26" fill="#3f9b5c"/><path d="M20 30q16-12 32 0M18 40q18-10 36 0M24 49q12-6 24 0" stroke="#f4efe3" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg>
-    <div><b>Wind</b><span>Farore's Wind. The arrow is a gust that knocks fliers down and spins fans.</span></div>
+    <div><b>Wind</b><span><i>Magic</i>Farore's Wind. Set a warp point and return to it.</span><span><i>Arrow</i>A gust that knocks fliers out of the air and spins fans.</span></div>
   </div>
   <div class="medal">
     <svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="33" fill="#8f3019"/><circle cx="36" cy="36" r="26" fill="#c8492a"/><path d="M36 16c9 12 14 19 7 30-3 5-11 5-14 0-6-9 3-14 7-30z" fill="#f4efe3"/></svg>
-    <div><b>Fire</b><span>Din's Fire. The arrow lights far-off torches and melts ice.</span></div>
+    <div><b>Fire</b><span><i>Magic</i>Din's Fire.</span><span><i>Arrow</i>Lights far-off torches and melts ice.</span></div>
   </div>
   <div class="medal">
     <svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="33" fill="#265f8f"/><circle cx="36" cy="36" r="26" fill="#3b86c4"/><path d="M36 17v38M20 26l32 20M52 26 20 46M31 20l5 5 5-5M31 52l5-5 5 5" stroke="#f4efe3" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg>
-    <div><b>Ice</b><span>A freezing ring that also puts out flames. The arrow freezes enemies and blade traps.</span></div>
+    <div><b>Ice</b><span><i>Magic</i>A freezing ring that also puts out flames.</span><span><i>Arrow</i>Freezes enemies and blade traps.</span></div>
   </div>
   <div class="medal">
     <svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="33" fill="#9a5612"/><circle cx="36" cy="36" r="26" fill="#d17a1f"/><path d="M36 36a3 3 0 0 1 6 0 8 8 0 0 1-14 0 13 13 0 0 1 24 0 18 18 0 0 1-34 0" stroke="#f4efe3" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg>
-    <div><b>Spirit</b><span>You become Navi: Link stays put while you fly ahead to scout rooms, slip through gaps and reach switches he can't. Drains magic while it's on. The arrow tears through possessed armor.</span></div>
+    <div><b>Spirit</b><span><i>Magic</i>You become Navi. Link stays put while you fly ahead to scout rooms, slip through gaps and reach switches he can't. Drains magic while it's on.</span><span><i>Arrow</i>Tears through possessed armor.</span></div>
   </div>
   <div class="medal">
     <svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="33" fill="#4a2f7d"/><circle cx="36" cy="36" r="26" fill="#6d4ab0"/><circle cx="33" cy="37" r="17" fill="#f4efe3"/><circle cx="41" cy="31" r="14" fill="#6d4ab0"/></svg>
-    <div><b>Shadow</b><span>You become a shadow: Link's body disappears, his shadow stays, and most enemies lose track of you. Drains magic while it's on. The arrow snuffs out torches, enemy searchlights and other light sources.</span></div>
+    <div><b>Shadow</b><span><i>Magic</i>You become a shadow. Link's body disappears, his shadow stays, and most enemies lose track of you. Drains magic while it's on.</span><span><i>Arrow</i>Snuffs out torches, enemy searchlights and other light sources.</span></div>
   </div>
   <div class="medal">
     <svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="33" fill="#8f7214"/><circle cx="36" cy="36" r="26" fill="#c9a227"/><circle cx="36" cy="36" r="7" fill="#f4efe3"/><path d="M36 16v8M36 48v8M16 36h8M48 36h8M22 22l6 6M44 44l6 6M50 22l-6 6M28 44l-6 6" stroke="#f4efe3" stroke-width="3.5" stroke-linecap="round"/></svg>
-    <div><b>Light</b><span>A burst that burns the undead. The arrow is still the one Ganon is afraid of.</span></div>
+    <div><b>Light</b><span><i>Magic</i>A burst that burns the undead.</span><span><i>Arrow</i>Still the one Ganon is afraid of.</span></div>
   </div>
 </div>
 
