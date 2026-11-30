@@ -108,6 +108,10 @@
   ol.route { list-style: none; padding: 0; margin: 32px 0; position: relative; }
   ol.route::before { content: ""; position: absolute; left: 15px; top: 10px; bottom: 10px; border-left: 3px dashed #b9ad95; }
   ol.route li { position: relative; padding-left: 52px; margin-bottom: 22px; }
+  ol.route .stop { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+  ol.route .stop .sage { font: 600 12px/1 "IBM Plex Mono", monospace; letter-spacing: 0.08em; text-transform: uppercase; color: var(--faint); }
+  ol.route .stop .new { margin-left: 0; }
+  ol.route .desc { display: block; color: var(--soft); }
   ol.route li .node { position: absolute; left: 3px; top: 4px; width: 27px; height: 27px; border-radius: 50%; border: 3px solid var(--paper); box-shadow: 0 0 0 2px var(--ink); }
 
   .new { font: 600 11px/1 "IBM Plex Mono", monospace; letter-spacing: 0.1em; text-transform: uppercase; color: var(--red); border: 1.5px solid var(--red); padding: 3px 6px 2px; margin-left: 8px; vertical-align: 2px; white-space: nowrap; }
@@ -269,14 +273,14 @@
 <p>Pull the Master Sword and the Spiritual Stones go dark. The Door of Time seals behind you, and you have to earn your way back.</p>
 
 <ol class="route">
-  <li><span class="node" style="background:#7a6a4f"></span><strong>Child era.</strong> Deku Tree, Dodongo's Cavern, Jabu-Jabu, plus a new stealth mission into Gerudo's Fortress.</li>
-  <li><span class="node" style="background:var(--wind)"></span><strong>Wind Temple</strong><span class="new">Reimagined Forest Temple</span> (Saria). Dampé's race gives you the Fairy Bow instead of the Hookshot, and an eye switch over the door is your way in. Inside are the Iron Boots, which keep you planted in the gusts.</li>
-  <li><span class="node" style="background:var(--fire)"></span><strong>Fire Temple</strong> (Darunia). The Megaton Hammer is still inside, and you walk out with fire magic and Fire Arrows.</li>
-  <li><span class="node" style="background:var(--ice)"></span><strong>Ice Temple</strong><span class="new">Reimagined Water Temple</span> (Ruto), under a frozen Lake Hylia. The Hookshot is inside, with the Longshot's range. Beat it and time travel opens up.</li>
-  <li><span class="node" style="background:#5d5a6b"></span><strong>Bottom of the Well</strong> for the Lens, then a Haunted Wasteland full of fake flagpoles.</li>
-  <li><span class="node" style="background:var(--spirit)"></span><strong>Spirit Temple</strong> (Nabooru). The Hover Boots move here.</li>
-  <li><span class="node" style="background:var(--shadow)"></span><strong>Shadow Temple</strong> (Impa), now the last of the six. Golden Gauntlets inside.</li>
-  <li><span class="node" style="background:var(--light)"></span><strong>Temple of Light</strong><span class="new solid">All new</span> (Rauru), then Ganon's Castle.</li>
+  <li><span class="node" style="background:#7a6a4f"></span><span class="stop"><strong>Child era</strong></span><span class="desc">Deku Tree, Dodongo's Cavern and Jabu-Jabu, plus a new stealth mission into Gerudo's Fortress.</span></li>
+  <li><span class="node" style="background:var(--wind)"></span><span class="stop"><strong>Wind Temple</strong><span class="sage">Saria</span><span class="new">Reimagined Forest Temple</span></span><span class="desc">Dampé's race gives you the Fairy Bow instead of the Hookshot, and an eye switch over the door is your way in. The Iron Boots are inside, and they keep you planted in the gusts.</span></li>
+  <li><span class="node" style="background:var(--fire)"></span><span class="stop"><strong>Fire Temple</strong><span class="sage">Darunia</span></span><span class="desc">The Megaton Hammer is still inside. You walk out with fire magic and Fire Arrows.</span></li>
+  <li><span class="node" style="background:var(--ice)"></span><span class="stop"><strong>Ice Temple</strong><span class="sage">Ruto</span><span class="new">Reimagined Water Temple</span></span><span class="desc">Buried under a frozen Lake Hylia. The Hookshot is inside, with the Longshot's range. Beat it and time travel opens back up.</span></li>
+  <li><span class="node" style="background:#5d5a6b"></span><span class="stop"><strong>Bottom of the Well</strong></span><span class="desc">The Lens of Truth, then a Haunted Wasteland full of fake flagpoles.</span></li>
+  <li><span class="node" style="background:var(--spirit)"></span><span class="stop"><strong>Spirit Temple</strong><span class="sage">Nabooru</span></span><span class="desc">The Hover Boots move here.</span></li>
+  <li><span class="node" style="background:var(--shadow)"></span><span class="stop"><strong>Shadow Temple</strong><span class="sage">Impa</span></span><span class="desc">Now the last of the six. The Golden Gauntlets are inside.</span></li>
+  <li><span class="node" style="background:var(--light)"></span><span class="stop"><strong>Temple of Light</strong><span class="sage">Rauru</span><span class="new solid">All new</span></span><span class="desc">The last stop before Ganon's Castle.</span></li>
 </ol>
 
 <p>This order finally gives Ice Arrows something to do. The original game already knows how to freeze Bongo Bongo's hands, the sliding blade traps and the Gerudo swordswomen. But you can't get Ice Arrows until the Gerudo Training Ground (an optional dungeon most players reach at the very end, if at all). Here they come with the Ice Medallion on the required path, with the Well, the Spirit Temple and the Shadow Temple still ahead.</p>
