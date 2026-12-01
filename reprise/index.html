@@ -156,6 +156,12 @@
   @media (max-width: 860px) { .layout { display: block; padding: 0 22px; } .toc { display: none; } .mast { padding-left: 22px; padding-right: 22px; } main { padding-top: 44px; } }
   @media (max-width: 600px) { .medals { grid-template-columns: 1fr; } }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  .shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin: 24px 0 10px; }
+  .shots figure { margin: 0; }
+  .shots img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid var(--rule); background: #1b1712; }
+  .shots a:hover img { outline: 3px solid var(--red); outline-offset: -3px; }
+  .shots figcaption { font-size: 14px; color: var(--faint); line-height: 1.4; margin-top: 6px; }
+  @media (max-width: 560px) { .shots { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -168,7 +174,7 @@
 </header>
 
 <div class="layout">
-<nav class="toc" aria-label="Quest Status"><p>Quest Status</p><ol><li><a href="#what-got-cut">What got cut</a></li><li><a href="#the-enemies-still-remember">The enemies still remember</a></li><li><a href="#what-reprise-puts-back">What Reprise puts back</a></li><li><a href="#the-route">The route</a></li><li><a href="#the-temple-of-light">The Temple of Light</a></li><li><a href="#new-set-pieces">New set pieces</a></li><li><a href="#whats-restored-and-whats-new">What's restored and what's new</a></li><li><a href="#how-its-built">How it's built</a></li></ol><a class="tw" href="https://x.com/Nintendrew_">Follow @Nintendrew_</a></nav>
+<nav class="toc" aria-label="Quest Status"><p>Quest Status</p><ol><li><a href="#screenshots">Screenshots</a></li><li><a href="#what-got-cut">What got cut</a></li><li><a href="#the-enemies-still-remember">The enemies still remember</a></li><li><a href="#what-reprise-puts-back">What Reprise puts back</a></li><li><a href="#the-route">The route</a></li><li><a href="#the-temple-of-light">The Temple of Light</a></li><li><a href="#new-set-pieces">New set pieces</a></li><li><a href="#whats-restored-and-whats-new">What's restored and what's new</a></li><li><a href="#how-its-built">How it's built</a></li></ol><a class="tw" href="https://x.com/Nintendrew_">Follow @Nintendrew_</a></nav>
 <main>
 
 <p class="opener">For years I figured Ocarina of Time was basically untouchable. I didn't think you could meaningfully improve the core game without breaking what made it special.</p>
@@ -178,6 +184,21 @@
 <p>Between the Spaceworld '97 prototype, the iQue source leak (which has dated developer commits in it) and years of fan research, it looks pretty clear that the game was bigger at one point and got cut down to make its 1998 release.</p>
 
 <p>Reprise is a Ship of Harkinian mod that explores what Ocarina of Time could have been with one more year in the oven.</p>
+
+<h2 id="screenshots">Screenshots</h2>
+
+<p>Early work-in-progress shots. Everything in them can still change.</p>
+
+<div class="shots">
+  <figure><a href="shots/great-fan-hall.jpg"><img src="shots/great-fan-hall.jpg" alt="Wind Temple: the great fan hall" width="960" height="540" loading="lazy"></a><figcaption>Wind Temple: the great fan hall</figcaption></figure>
+  <figure><a href="shots/stalfos-arena.jpg"><img src="shots/stalfos-arena.jpg" alt="Stalfos arena" width="960" height="540" loading="lazy"></a><figcaption>Stalfos arena</figcaption></figure>
+  <figure><a href="shots/boss-door.jpg"><img src="shots/boss-door.jpg" alt="Wind Temple boss door" width="960" height="540" loading="lazy"></a><figcaption>Wind Temple boss door</figcaption></figure>
+  <figure><a href="shots/meadow-ladder.jpg"><img src="shots/meadow-ladder.jpg" alt="Climbing the ladder to the Wind Temple" width="960" height="540" loading="lazy"></a><figcaption>Climbing the ladder to the Wind Temple</figcaption></figure>
+  <figure><a href="shots/frozen-cathedral.jpg"><img src="shots/frozen-cathedral.jpg" alt="The frozen cathedral" width="960" height="540" loading="lazy"></a><figcaption>The frozen cathedral</figcaption></figure>
+  <figure><a href="shots/quest-status.jpg"><img src="shots/quest-status.jpg" alt="Quest Status with the Wind Medallion" width="960" height="540" loading="lazy"></a><figcaption>Quest Status with the Wind Medallion</figcaption></figure>
+  <figure><a href="shots/morpha-core.jpg"><img src="shots/morpha-core.jpg" alt="Morpha's core in the tentacle" width="960" height="540" loading="lazy"></a><figcaption>Morpha's core in the tentacle</figcaption></figure>
+  <figure><a href="shots/light-emblem.jpg"><img src="shots/light-emblem.jpg" alt="Temple of Light emblem" width="960" height="560" loading="lazy"></a><figcaption>Temple of Light emblem</figcaption></figure>
+</div>
 
 <h2 id="what-got-cut">What got cut</h2>
 
