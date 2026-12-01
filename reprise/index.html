@@ -134,6 +134,28 @@
   .soon a.follow { display: inline-block; font: 600 14px/1 "IBM Plex Mono", monospace; letter-spacing: 0.06em; color: var(--ink); text-decoration: none; border: 1.5px solid var(--ink); padding: 13px 20px 12px; }
   .soon a.follow:hover, .soon a.follow:focus-visible { background: var(--ink); color: var(--paper); }
   footer { font-size: 15px; color: var(--faint); line-height: 1.6; }
+
+  /* wide layout preview */
+  body { font-size: 18px; }
+  .mast { max-width: 1180px; padding-left: 32px; padding-right: 32px; }
+  .mast h1 { font-size: clamp(72px, 12vw, 150px); }
+  .mast .tagline { max-width: 34em; }
+  .layout { max-width: 1180px; margin: 0 auto; padding: 0 32px; display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 56px; }
+  main { max-width: 860px; margin: 0; padding: 44px 0 96px; }
+  main > p, main > ul, main > h2, main > h3, main > .textbox, main > .scene-card { max-width: 760px; }
+  .wide { margin-left: 0; margin-right: 0; }
+  .split { gap: 56px; }
+  .toc { position: sticky; top: 0; align-self: start; padding: 48px 0 24px; font: 15px/1.4 "IBM Plex Serif", Georgia, serif; }
+  .toc p { font: 600 12px/1 "IBM Plex Mono", monospace; letter-spacing: .12em; text-transform: uppercase; color: var(--faint); margin: 0 0 14px; }
+  .toc ol { list-style: none; padding: 0; margin: 0 0 28px; border-left: 2px solid var(--rule); }
+  .toc li { margin: 0; }
+  .toc ol a { display: block; padding: 6px 0 6px 14px; margin-left: -2px; border-left: 2px solid transparent; color: var(--soft); text-decoration: none; }
+  .toc ol a:hover, .toc ol a.on { color: var(--ink); border-left-color: var(--red); }
+  .toc .tw { font: 600 13px/1 "IBM Plex Mono", monospace; color: var(--red); text-decoration: none; }
+  html { scroll-behavior: smooth; scroll-padding-top: 20px; }
+  @media (max-width: 860px) { .layout { display: block; padding: 0 22px; } .toc { display: none; } .mast { padding-left: 22px; padding-right: 22px; } main { padding-top: 44px; } }
+  @media (max-width: 600px) { .medals { grid-template-columns: 1fr; } }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
 </head>
 <body>
@@ -145,6 +167,8 @@
 <hr>
 </header>
 
+<div class="layout">
+<nav class="toc" aria-label="Quest Status"><p>Quest Status</p><ol><li><a href="#what-got-cut">What got cut</a></li><li><a href="#the-enemies-still-remember">The enemies still remember</a></li><li><a href="#what-reprise-puts-back">What Reprise puts back</a></li><li><a href="#the-route">The route</a></li><li><a href="#the-temple-of-light">The Temple of Light</a></li><li><a href="#new-set-pieces">New set pieces</a></li><li><a href="#whats-restored-and-whats-new">What's restored and what's new</a></li><li><a href="#how-its-built">How it's built</a></li></ol><a class="tw" href="https://x.com/Nintendrew_">Follow @Nintendrew_</a></nav>
 <main>
 
 <p class="opener">For years I figured Ocarina of Time was basically untouchable. I didn't think you could meaningfully improve the core game without breaking what made it special.</p>
@@ -155,7 +179,7 @@
 
 <p>Reprise is a Ship of Harkinian mod that explores what Ocarina of Time could have been with one more year in the oven.</p>
 
-<h2>What got cut</h2>
+<h2 id="what-got-cut">What got cut</h2>
 
 <p>If you actually read the dialogue when the sages hand over their medallions, it sounds a little weird. Here's Impa:</p>
 
@@ -197,7 +221,7 @@
 
 <p>The developers have talked about this. In a 2011 Iwata Asks interview, cutscene director Takumi Kawagoe said "even after the game was basically done, a lot had to be switched in," and gave the example of an item getting pulled out of one dungeon because another dungeon needed it.</p>
 
-<h2>The enemies still remember</h2>
+<h2 id="the-enemies-still-remember">The enemies still remember</h2>
 
 <p>Every enemy in Ocarina of Time has a damage table that says how much each weapon hurts it. Even though Wind, Shadow, and Spirit Arrows were cut, their columns are still sitting in those tables with actual numbers plugged in. The Like Like's code even references them by name.</p>
 
@@ -239,7 +263,7 @@
 
 <div class="gem" aria-hidden="true"><span></span><svg viewBox="0 0 16 28"><path d="M8 1 15 8v12l-7 7-7-7V8z" fill="#2f9b57" stroke="#1f1b16" stroke-width="1.5"/><path d="M8 5.5 11.5 9v10L8 22.5 4.5 19V9z" fill="#57c27e"/></svg><span></span></div>
 
-<h2>What Reprise puts back</h2>
+<h2 id="what-reprise-puts-back">What Reprise puts back</h2>
 
 <p>In Reprise, every medallion once again grants you both a spell and a matching magic arrow. Whenever the leaked data or prototype code tells us how an ability worked, I stuck as close to Nintendo's intent as possible. Where nothing survived, I borrowed from the games Nintendo made right after, mostly Majora's Mask and The Wind Waker.</p>
 
@@ -274,7 +298,7 @@
 
 <p>With the spells back on the medallions, the Great Fairies give upgrades instead.</p>
 
-<h2>The route</h2>
+<h2 id="the-route">The route</h2>
 
 <p>When you pull the Master Sword, the three Spiritual Stones go dark and the Door of Time seals behind you, so you're stuck as an adult until three temples recharge them.</p>
 
@@ -295,7 +319,7 @@
 
 <p>Meanwhile, beating the Gerudo Training Ground now rewards the Poacher's Saw to kick off the Biggoron's Sword trade sequence. That part isn't from the data, it's my own call. I like it because the Training Ground needed a new prize once the Ice Arrows moved, the Fortress already ties into the trade quest through that child-only Odd Mushroom chest, and the name finally makes sense. It's the master carpenter's saw, stolen by a band of thieves and kept as a trophy.</p>
 
-<h2>The Temple of Light</h2>
+<h2 id="the-temple-of-light">The Temple of Light</h2>
 
 <p>You've actually been there already. It's the first thing Rauru tells you when Link wakes up seven years older:</p>
 
@@ -309,7 +333,7 @@
 
 <p>Ganondorf's monsters have taken it over and use the temple's own light as searchlights. Shadow magic hides you from patrols as long as you hold still when a light passes over you. It's heavily inspired by the Forsaken Fortress, and it uses pretty much every item you have. You rescue Rauru at the end, and this time you actually earn the Light Medallion.</p>
 
-<h2>New set pieces</h2>
+<h2 id="new-set-pieces">New set pieces</h2>
 
 <div class="scene-card" style="--c: #b0621a">
 <h3>Gerudo's Fortress as Child Link</h3>
@@ -338,7 +362,7 @@
 
 <div class="gem" aria-hidden="true"><span></span><svg viewBox="0 0 16 28"><path d="M8 1 15 8v12l-7 7-7-7V8z" fill="#2f9b57" stroke="#1f1b16" stroke-width="1.5"/><path d="M8 5.5 11.5 9v10L8 22.5 4.5 19V9z" fill="#57c27e"/></svg><span></span></div>
 
-<h2>What's restored and what's new</h2>
+<h2 id="whats-restored-and-whats-new">What's restored and what's new</h2>
 
 <div class="split">
 <div>
@@ -371,7 +395,7 @@
 
 <p>The Ice Cavern is folded into the Ice Temple, and shooting the sun and the Odd Potion errand are gone.</p>
 
-<h2>How it's built</h2>
+<h2 id="how-its-built">How it's built</h2>
 
 <p>Reprise is a mod for Ship of Harkinian, the PC port built on the Ocarina of Time decompilation, so it runs natively and you bring your own copy of the game. Before release I'm running the whole item route through the same kind of logic checks randomizers use, so you can't soft-lock yourself by playing in a weird order.</p>
 
@@ -393,5 +417,18 @@
 </footer>
 
 </main>
+</div>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc ol a'));
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  function mark() {
+    var cur = -1, line = innerHeight * 0.3;
+    heads.forEach(function (h, i) { if (h && h.getBoundingClientRect().top < line) cur = i; });
+    links.forEach(function (a, i) { a.classList.toggle('on', i === cur); });
+  }
+  addEventListener('scroll', mark, { passive: true }); mark();
+})();
+</script>
 </body>
 </html>
