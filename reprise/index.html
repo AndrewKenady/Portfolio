@@ -147,42 +147,44 @@
 
 <main>
 
-<p class="opener">For the longest time I thought Ocarina of Time couldn't be fundamentally improved. It's just that good.</p>
+<p class="opener">For years I figured Ocarina of Time was basically untouchable. I didn't think you could meaningfully improve the core game without breaking what made it special.</p>
 
-<p>Then I fell down a rabbit hole into its development. A Spaceworld '97 prototype, the iQue source leak with dated developer commits, and decades of fan research all point to the same thing: a bigger game that got trimmed under deadline.</p>
+<p>What changed my mind was a LiamSixx video, <a href="https://youtu.be/vusoGpkndDo">Why the Ice Arrows Accidentally Became Useless</a>. His theory is that the Iron Boots and Ice Arrows got swapped late in development. I'm not fully sold on that exact swap, but it got me reading about how much was still changing near the end, and that sent me down the rabbit hole.</p>
 
-<p>Reprise is a Ship of Harkinian mod that asks what OoT looks like with one more year in the oven, and then builds it.</p>
+<p>Between the Spaceworld '97 prototype, the iQue source leak (which has dated developer commits in it) and years of fan research, it looks pretty clear that the game was bigger at one point and got cut down to make its 1998 release.</p>
+
+<p>Reprise is a Ship of Harkinian mod where I try to build what Ocarina of Time might have looked like with one more year in the oven.</p>
 
 <h2>What got cut</h2>
 
-<p>Listen to what the sages actually say when they hand you a medallion. Here's Impa:</p>
+<p>If you actually read the dialogue when the sages hand over their medallions, it sounds a little weird. Here's Impa:</p>
 
 <div class="textbox">Now I put my <span class="r">power</span>, which should be helpful to you, into this Medallion!</div>
 
-<p>Darunia tells you his holds the power of the fire spirits. Saria says she'll help you as the Forest Sage. And every single time, the game tells you the sage has added their power to yours. Then nothing happens. You get another icon on the pause screen. That always struck me as odd.</p>
+<p>Darunia says his holds the power of the fire spirits. Saria promises to help you as the Forest Sage. Every single time, they tell you they're lending you their power, and then nothing happens. You just get another icon on your quest status screen.</p>
 
-<p>Reading about the game's development is where it finally made sense. The medallions were usable items until a few short months before launch. Each one was a spell you set to a C button, and each one powered its own magic arrow. Here's the Fire Medallion in a 1997 prototype:</p>
+<p>The prototype builds explain why. Up until a few months before launch, the medallions were actual usable items. You could equip them to a C-button to cast spells, and each one powered its own matching magic arrow. Here's the text box for the Fire Medallion in a 1997 build:</p>
 
 <div class="textbox">You got the <span class="r">Fire Medallion</span>! Set it to <span class="b">C</span> to cast magic!</div>
 
-<p>Then the system was pulled apart. The spells that were finished got handed to Great Fairies under new names, and the rest were deleted:</p>
+<p>Late in development, that whole system got pulled. Whatever spells were already working got repurposed as Great Fairy rewards under new names, and the rest were scrapped:</p>
 
 <div class="tablebox">
 <table class="plain">
-  <thead><tr><th>Medallion</th><th>What it did</th><th>What happened to it</th></tr></thead>
+  <thead><tr><th>Medallion</th><th>Original purpose</th><th>Fate in the final game</th></tr></thead>
   <tbody>
-    <tr><td>Fire</td><td>A fire spell</td><td>Became Din's Fire</td></tr>
-    <tr><td>Wind (now Forest)</td><td>Warped you out of danger</td><td>Became Farore's Wind</td></tr>
-    <tr><td>Shadow</td><td>Darkness that hid you from enemies</td><td>Reworked into Nayru's Love</td></tr>
-    <tr><td>Ice (now Water)</td><td>Froze things solid and put out fires</td><td><span class="cut">Deleted</span></td></tr>
-    <tr><td>Spirit</td><td>Let you fly around as Navi</td><td><span class="cut">Deleted</span></td></tr>
-    <tr><td>Light</td><td>Lit up everything and drove off the dark</td><td><span class="cut">Deleted</span></td></tr>
+    <tr><td>Fire</td><td>A burst of fire magic</td><td>Turned into Din's Fire</td></tr>
+    <tr><td>Wind (now Forest)</td><td>Warped you back to a set point</td><td>Turned into Farore's Wind</td></tr>
+    <tr><td>Shadow</td><td>Cloaked you in darkness to hide from enemies</td><td>Reworked into Nayru's Love</td></tr>
+    <tr><td>Ice (now Water)</td><td>Froze targets solid and doused flames</td><td><span class="cut">Deleted</span></td></tr>
+    <tr><td>Spirit</td><td>Let you fly around directly as Navi</td><td><span class="cut">Deleted</span></td></tr>
+    <tr><td>Light</td><td>Flooded the room with light and drove off darkness</td><td><span class="cut">Deleted</span></td></tr>
   </tbody>
 </table>
 </div>
-<p class="note">The code still shows the seams: Din's Fire is <code>Magic_Fire</code>, Farore's Wind is <code>Magic_Wind</code>, and Nayru's Love is <code>Magic_Dark</code>.</p>
+<p class="note">The internal names still give it away. Din's Fire is internally named <code>Magic_Fire</code>, Farore's Wind is <code>Magic_Wind</code>, and Nayru's Love is <code>Magic_Dark</code>.</p>
 
-<p>The arrows went the same way. Fire, Ice and Light Arrows survived, cut loose from their medallions and scattered around the map. Wind, Spirit and Shadow Arrows were deleted. The developer commit log shows the whole thing going in, growing, and coming back out:</p>
+<p>The magic arrows met the exact same fate. Fire, Ice, and Light Arrows survived, detached from their medallions and moved to other spots around Hyrule, while Wind, Spirit, and Shadow Arrows were cut altogether. The developer commit log shows the whole thing going in and coming back out.</p>
 
 <pre class="log"><span class="d">1998-02-20</span>  magic (fire, wind, ice)
 <span class="d">1998-04-15</span>  Magic_Light Magic_Dark Magic_Soul added
@@ -191,13 +193,13 @@
 <span class="d">1998-08-29</span>  <span class="k">magic, magic arrows partially deleted</span></pre>
 <p class="note">Translated commit messages from the iQue source leak.</p>
 
-<p>That last line landed 84 days before the game came out in Japan. The <code>shot_sun</code> entry is the "shoot an arrow at the sun" trick at Lake Hylia, which is how you get Fire Arrows in the final game. It went in a month before the cut, a new home for an arrow that was about to lose its medallion.</p>
+<p>That final deletion happened just 84 days before Ocarina of Time launched in Japan. The line above it is interesting too. <code>shot_sun</code> is the Lake Hylia puzzle where you shoot an arrow at the sunrise to get the Fire Arrows, and it went in about a month before the cut. My guess is it was there to give the Fire Arrow a new home once its medallion was gone.</p>
 
-<p>None of this was unusual for the project. Looking back in 2011, cutscene director Takumi Kawagoe said that "even after the game was basically done, a lot had to be switched in." His example was an item getting pulled out of one dungeon because another dungeon needed it, and he said changes like that piled up right at the end of development.</p>
+<p>The developers have talked about this. In a 2011 Iwata Asks interview, cutscene director Takumi Kawagoe said "even after the game was basically done, a lot had to be switched in," and gave the example of an item getting pulled out of one dungeon because another dungeon needed it.</p>
 
 <h2>The enemies still remember</h2>
 
-<p>Every enemy in the game has a damage table: how much each weapon hurts it. The deleted arrows still have their own columns in those tables, filled in. The Like Like's code even names them.</p>
+<p>Every enemy in Ocarina of Time has a damage table that says how much each weapon hurts it. Even though Wind, Shadow, and Spirit Arrows were cut, their columns are still sitting in those tables with actual numbers plugged in. The Like Like's code even references them by name.</p>
 
 <div class="tablebox wide">
 <table>
@@ -222,114 +224,116 @@
   </tbody>
 </table>
 </div>
-<p class="note">From the community decompilation of OoT (zeldaret/oot), each enemy's damage table.</p>
+<p class="note">Pulled directly from each enemy's damage table in the community decompilation (zeldaret/oot).</p>
 
-<p>You can read the design right off it. Wind arrows were for knocking things out of the air. Spirit arrows were for breaking possessed armor, which is a nice detail considering Nabooru turns out to be trapped inside one.</p>
+<p>Wind Arrows did extra damage to things like Guays, Wallmasters, Moblins and Bongo Bongo. Shadow and Spirit Arrows both did 15 to the Like Like, which is a huge number in this game, and Spirit Arrows did the same to Iron Knuckles, which is a fun detail when you remember Nabooru ends up trapped inside one. Some enemies were even immune: Stalchildren and Stingers take nothing from Shadow or Spirit Arrows.</p>
 
-<h3>A few other leftovers</h3>
+<h3>Other scraps left in the ROM</h3>
 <ul>
-  <li>The prototype menus call the Forest and Water Medallions the Wind and Ice Medallions. The warp songs were the Minuet of Wind and the Waltz of Water.</li>
-  <li>Unused cutscenes drain the Spiritual Stones when you first jump to the future. You were meant to be stuck as an adult until three temples recharged them.</li>
-  <li>Gerudo's Fortress has guards and a Heart Piece that only appear as a kid, and a rooftop chest that gives child Link an Odd Mushroom.</li>
-  <li>The Haunted Wasteland is the "Desert of Illusions" in Japanese, and unused Navi text asks which flagpoles are real.</li>
-  <li>Every ordered list in the game puts Spirit before Shadow. Shadow was meant to be the last temple.</li>
+  <li>In prototype menus, the Forest and Water Medallions are still called the Wind and Ice Medallions, paired with the Minuet of Wind and Waltz of Water.</li>
+  <li>Unused cutscenes drain the Spiritual Stones of their glow the moment you pull the Master Sword, meaning you were supposed to be trapped in the future until three temples recharged them.</li>
+  <li>Gerudo's Fortress has patrolling guards, a Piece of Heart, and a rooftop chest holding an Odd Mushroom that are coded to only load when you're Child Link.</li>
+  <li>In Japanese, the Haunted Wasteland is called the "Desert of Illusions," and unused Navi dialogue asks Link which guide flags are real and which are fakes.</li>
+  <li>Every internal list in the game puts the Spirit Medallion before Shadow, so the Shadow Temple was probably meant to be the last dungeon.</li>
 </ul>
 
 <div class="gem" aria-hidden="true"><span></span><svg viewBox="0 0 16 28"><path d="M8 1 15 8v12l-7 7-7-7V8z" fill="#2f9b57" stroke="#1f1b16" stroke-width="1.5"/><path d="M8 5.5 11.5 9v10L8 22.5 4.5 19V9z" fill="#57c27e"/></svg><span></span></div>
 
 <h2>What Reprise puts back</h2>
 
-<p>Every medallion gives you a spell and an arrow again. Where the data says what something did, that's what it does (or close to it). Where it doesn't, I filled the gap with ideas Nintendo actually shipped in that era, mostly from Majora's Mask and Wind Waker.</p>
+<p>In Reprise, every medallion once again grants you both a spell and a matching magic arrow. Whenever the leaked data or prototype code tells us how an ability worked, I stuck as close to Nintendo's intent as possible. Where nothing survived, I borrowed from the games Nintendo made right after, mostly Majora's Mask and The Wind Waker.</p>
 
-<p>Wind Waker in particular plays like a second pass at ideas Ocarina ran out of time for. It has a Wind Temple you cross in Iron Boots, a seagull you fly yourself while Link stands still, and a fortress you sneak through under searchlights. All three show up here.</p>
+<p>Wind Waker especially feels like where some of these ideas ended up. It has a Wind Temple where you use the Iron Boots against the wind, a seagull you control while Link stands still, and the Forsaken Fortress with its searchlights. I'm borrowing all of that.</p>
 
 <div class="medals">
   <div class="medal">
     <svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="33" fill="#2c6f42"/><circle cx="36" cy="36" r="26" fill="#3f9b5c"/><path d="M20 30q16-12 32 0M18 40q18-10 36 0M24 49q12-6 24 0" stroke="#f4efe3" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg>
-    <div><b>Wind</b><span>Wind magic (Farore's Wind) warps you back to a point you set. The arrow is a gust that knocks fliers down and blows out flames.</span></div>
+    <div><b>Wind</b><span>Wind magic (Farore's Wind) warps you back to a warp point you drop in a dungeon. Wind Arrows fire a gust that knocks flying enemies out of the air and snuffs out torches.</span></div>
   </div>
   <div class="medal">
     <svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="33" fill="#8f3019"/><circle cx="36" cy="36" r="26" fill="#c8492a"/><path d="M36 16c9 12 14 19 7 30-3 5-11 5-14 0-6-9 3-14 7-30z" fill="#f4efe3"/></svg>
-    <div><b>Fire</b><span>Fire magic (Din's Fire) burns everything around you. The arrow lights far-off torches and melts ordinary ice.</span></div>
+    <div><b>Fire</b><span>Fire magic (Din's Fire) unleashes a dome of flame around Link. Fire Arrows ignite distant torches and melt standard ice blocks.</span></div>
   </div>
   <div class="medal">
     <svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="33" fill="#265f8f"/><circle cx="36" cy="36" r="26" fill="#3b86c4"/><path d="M36 17v38M20 26l32 20M52 26 20 46M31 20l5 5 5-5M31 52l5-5 5 5" stroke="#f4efe3" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg>
-    <div><b>Ice</b><span>Ice magic (Nayru's Love) seals you in a crystal that blocks all damage. The arrow freezes enemies and blade traps in place.</span></div>
+    <div><b>Ice</b><span>Ice magic (Nayru's Love) encases you in a protective crystal that shrugs off hits. Ice Arrows freeze enemies and sliding blade traps in place.</span></div>
   </div>
   <div class="medal">
     <svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="33" fill="#9a5612"/><circle cx="36" cy="36" r="26" fill="#d17a1f"/><path d="M36 36a3 3 0 0 1 6 0 8 8 0 0 1-14 0 13 13 0 0 1 24 0 18 18 0 0 1-34 0" stroke="#f4efe3" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg>
-    <div><b>Spirit</b><span>You become Navi and fly ahead while Link stays put. The arrow tears through possessed armor.</span></div>
+    <div><b>Spirit</b><span>Lets you take direct control of Navi to scout ahead while Link waits below. Spirit Arrows punch straight through possessed armor.</span></div>
   </div>
   <div class="medal">
     <svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="33" fill="#4a2f7d"/><circle cx="36" cy="36" r="26" fill="#6d4ab0"/><circle cx="33" cy="37" r="17" fill="#f4efe3"/><circle cx="41" cy="31" r="14" fill="#6d4ab0"/></svg>
-    <div><b>Shadow</b><span>Link vanishes and only his shadow remains, so enemies lose track of you. The arrow kills searchlights and any light that isn't a flame.</span></div>
+    <div><b>Shadow</b><span>Turns Link invisible so only his shadow shows, letting you slip past guards unseen. Shadow Arrows knock out searchlights and other light that isn't fire.</span></div>
   </div>
   <div class="medal">
     <svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="33" fill="#8f7214"/><circle cx="36" cy="36" r="26" fill="#c9a227"/><circle cx="36" cy="36" r="7" fill="#f4efe3"/><path d="M36 16v8M36 48v8M16 36h8M48 36h8M22 22l6 6M44 44l6 6M50 22l-6 6M28 44l-6 6" stroke="#f4efe3" stroke-width="3.5" stroke-linecap="round"/></svg>
-    <div><b>Light</b><span>A burst of light that burns the undead. The arrow is still the one Ganon is afraid of.</span></div>
+    <div><b>Light</b><span>A burst of light that hurts the undead. Light Arrows are still the ones Ganon is afraid of.</span></div>
   </div>
 </div>
 
-<p>The Great Fairies give upgrades instead of spells.</p>
+<p>With the spells back on the medallions, the Great Fairies give upgrades instead.</p>
 
 <h2>The route</h2>
 
-<p>Pull the Master Sword and the Spiritual Stones go dark. The Door of Time seals behind you, and you have to earn your way back.</p>
+<p>When you pull the Master Sword, the three Spiritual Stones go dark and the Door of Time seals behind you, so you're stuck as an adult until three temples recharge them.</p>
 
 <ol class="route">
-  <li><span class="node" style="background:#7a6a4f"></span><span class="stop"><strong>Child era</strong></span><span class="desc">Deku Tree, Dodongo's Cavern and Jabu-Jabu, plus a new stealth mission into Gerudo's Fortress.</span></li>
-  <li><span class="node" style="background:var(--wind)"></span><span class="stop"><strong>Wind Temple</strong><span class="new">Reimagined Forest Temple</span></span><span class="desc">Dampé's race gives you the Fairy Bow instead of the Hookshot. Shoot the clasp holding a ladder by the door and it drops, which is your way in. The Iron Boots are inside, and they keep you planted in the gusts. You leave with wind magic and Wind Arrows.</span></li>
-  <li><span class="node" style="background:var(--fire)"></span><span class="stop"><strong>Fire Temple</strong></span><span class="desc">The Megaton Hammer is still inside. You leave with fire magic and Fire Arrows.</span></li>
-  <li><span class="node" style="background:var(--ice)"></span><span class="stop"><strong>Ice Temple</strong><span class="new">Reimagined Water Temple</span></span><span class="desc">Buried under a frozen Lake Hylia. The Hookshot is inside, with the Longshot's range. You leave with ice magic and Ice Arrows, and time travel opens back up.</span></li>
-  <li><span class="node" style="background:#5d5a6b"></span><span class="stop"><strong>Bottom of the Well</strong></span><span class="desc">The Lens of Truth, then a Haunted Wasteland full of fake flagpoles.</span></li>
-  <li><span class="node" style="background:var(--spirit)"></span><span class="stop"><strong>Spirit Temple</strong></span><span class="desc">The Hover Boots move here. You leave with spirit magic and Spirit Arrows.</span></li>
-  <li><span class="node" style="background:var(--shadow)"></span><span class="stop"><strong>Shadow Temple</strong></span><span class="desc">You can take it before the Spirit Temple, but it wants the Hover Boots. The Golden Gauntlets are inside. You leave with shadow magic and Shadow Arrows.</span></li>
-  <li><span class="node" style="background:var(--light)"></span><span class="stop"><strong>Temple of Light</strong><span class="new solid">All new</span></span><span class="desc">The last stop before Ganon's Castle. You leave with light magic and Light Arrows.</span></li>
+  <li><span class="node" style="background:#7a6a4f"></span><span class="stop"><strong>Child era</strong></span><span class="desc">The Deku Tree, Dodongo's Cavern, and Jabu-Jabu's Belly, plus a new stealth mission into Gerudo's Fortress.</span></li>
+  <li><span class="node" style="background:var(--wind)"></span><span class="stop"><strong>Wind Temple</strong><span class="new">Reimagined Forest Temple</span></span><span class="desc">Dampé's race gives you the Fairy Bow instead of the Hookshot, and you shoot down a hanging ladder to get in. That ladder is a real unused object from the game files. The Iron Boots are inside.</span></li>
+  <li><span class="node" style="background:var(--fire)"></span><span class="stop"><strong>Fire Temple</strong></span><span class="desc">Mostly how you remember it, Megaton Hammer included.</span></li>
+  <li><span class="node" style="background:var(--ice)"></span><span class="stop"><strong>Ice Temple</strong><span class="new">Reimagined Water Temple</span></span><span class="desc">Buried beneath a frozen Lake Hylia. The Hookshot is in here with the Longshot's range, and beating it opens time travel back up.</span></li>
+  <li><span class="node" style="background:#5d5a6b"></span><span class="stop"><strong>Bottom of the Well</strong></span><span class="desc">The Lens of Truth, which you need for the fake flags in the Haunted Wasteland.</span></li>
+  <li><span class="node" style="background:var(--spirit)"></span><span class="stop"><strong>Spirit Temple</strong></span><span class="desc">The Hover Boots moved here.</span></li>
+  <li><span class="node" style="background:var(--shadow)"></span><span class="stop"><strong>Shadow Temple</strong></span><span class="desc">You can do it before the Spirit Temple, but it needs the Hover Boots. The Golden Gauntlets are inside.</span></li>
+  <li><span class="node" style="background:var(--light)"></span><span class="stop"><strong>Temple of Light</strong><span class="new solid">All new</span></span><span class="desc">The last dungeon before Ganon's Castle. More on that below.</span></li>
 </ol>
 
-<p>This order finally gives Ice Arrows something to do. The original game already knows how to freeze Bongo Bongo's hands, the sliding blade traps and the Gerudo swordswomen. But you can't get Ice Arrows until the Gerudo Training Ground (an optional dungeon most players reach at the very end, if at all). Here they come with the Ice Medallion on the required path, with the Well, the Spirit Temple and the Shadow Temple still ahead.</p>
+<p>Each temple also gives you its medallion's spell and arrow, so you keep getting new tools the whole way through.</p>
 
-<p>On the side, the Gerudo Training Ground pays out the Poacher's Saw, which kicks off the Biggoron's Sword quest. That one's my call, but the clues line up: the Training Ground's Ice Arrows never fit once the arrows belonged to the medallions, the Fortress was already tied into the trade quest through that child-only Odd Mushroom chest, and the name finally makes sense. It's the master carpenter's saw, stolen by a band of thieves and kept as a trophy.</p>
+<p>Shuffling the order like this finally gives Ice Arrows a real job. The original game already lets Ice Arrows freeze Bongo Bongo's hands, sliding blade traps and Gerudo guards, but you don't get them until the Gerudo Training Ground, an optional dungeon a lot of players never finish. Putting them on the main path after the Ice Temple means you actually get to use them through the Well, the Spirit Temple, and the Shadow Temple.</p>
+
+<p>Meanwhile, beating the Gerudo Training Ground now rewards the Poacher's Saw to kick off the Biggoron's Sword trade sequence. That part isn't from the data, it's my own call. I like it because the Training Ground needed a new prize once the Ice Arrows moved, the Fortress already ties into the trade quest through that child-only Odd Mushroom chest, and the name finally makes sense. It's the master carpenter's saw, stolen by a band of thieves and kept as a trophy.</p>
 
 <h2>The Temple of Light</h2>
 
-<p>You've been there already. It's the first thing Rauru tells you when you wake up seven years older:</p>
+<p>You've actually been there already. It's the first thing Rauru tells you when Link wakes up seven years older:</p>
 
 <div class="textbox">This is the Chamber of Sages, inside the <span class="r">Temple of Light</span>...</div>
 
-<p>He calls it the last stronghold against Ganondorf, at the very center of the Sacred Realm. Then the game never lets you see another room of it. Five medallions are earned in temples. The sixth is handed to you in a cutscene.</p>
+<p>He calls it the last stronghold against Ganondorf, in the middle of the Sacred Realm, and then you never see any more of it. Five medallions come from temples, and Rauru just hands you the sixth.</p>
 
-<p>Fans have been arguing about a lost Light Temple since 1998, and as far as anyone can tell, Nintendo never built one. So this is the one place where Reprise goes past restoring and finishes the thought.</p>
+<p>Fans have wondered about a cut Light Temple since 1998, but as far as I can tell Nintendo never built one. So this part is my design, not a restoration.</p>
 
-<p>Once you hold both the Spirit and Shadow Medallions, you get pulled into the Chamber of Sages like every other time, except Rauru is gone. The other five sages are panicking. A door that's been sealed the whole game is standing open, and warp songs don't work in the Sacred Realm. The only way out is through.</p>
+<p>Once you claim both the Spirit and Shadow Medallions, you get pulled back into the Chamber of Sages like usual, except this time Rauru is gone. The other sages are panicking, a door that's been sealed all game is open, and warp songs don't work in the Sacred Realm, so once you go in you're committed.</p>
 
-<p>Ganondorf's monsters hold the temple and sweep its halls with searchlights made from its own stolen light. Shadow magic hides you from the guards, but the lights still catch your shadow. By now you're carrying every item in the game, and the temple asks for all of them. Free Rauru, and the Light Medallion is finally something you earned.</p>
+<p>Ganondorf's monsters have taken it over and use the temple's own light as searchlights. Shadow magic hides you from patrols as long as you hold still when a light passes over you. It's heavily inspired by the Forsaken Fortress, and it uses pretty much every item you have. You rescue Rauru at the end, and this time you actually earn the Light Medallion.</p>
 
 <h2>New set pieces</h2>
 
 <div class="scene-card" style="--c: #b0621a">
 <h3>Gerudo's Fortress as Child Link</h3>
-<p>A stealth mission seven years early. Slip past the guards, stun them with the slingshot, and free the captured carpenters. When you come back as an adult, their bridge over the valley is finished.</p>
+<p>Sneak past the guards as a kid, stun them with the slingshot and free the captured carpenters. When you come back as an adult, their bridge across Gerudo Valley is finished.</p>
 </div>
 
 <div class="scene-card" style="--c: #5d5a6b">
 <h3>The Door of Time seals behind you</h3>
-<p>Pull the Master Sword and the three Spiritual Stones go dark on the altar. There's no going back to being a kid. Each of the first three temples relights one Stone, and when the third one glows the door opens again.</p>
+<p>Pull the Master Sword and the Spiritual Stones go dark on the altar. Each of the first three adult temples relights one, and when all three glow the door opens again.</p>
 </div>
 
 <div class="scene-card" style="--c: #2f7d47">
 <h3>The Wind Temple</h3>
-<p>The Forest Temple, rebuilt around wind. Gusts shove you off ledges and across gaps until you find the Iron Boots, and from then on the wind is something you use: boots on to stand your ground, boots off to let it carry you.</p>
+<p>The Forest Temple, rebuilt around wind. Gusts push you off ledges and across gaps until you find the Iron Boots. After that you can put them on to hold your ground or take them off and let the wind carry you.</p>
 </div>
 
 <div class="scene-card" style="--c: #2f6fa3">
 <h3>Lake Hylia is frozen</h3>
-<p>Morpha has frozen the whole water system: Zora's Domain, the fountain, the lake. You walk out on the ice, and the temple is somewhere underneath you. Beat it and everything thaws at once. In the original, Zora's Domain just stays frozen forever.</p>
+<p>Morpha has frozen everything from Zora's Domain down to Lake Hylia. You walk out on the ice, and the temple is somewhere underneath. Beating it thaws everything at once. In the original, Zora's Domain just stays frozen.</p>
 </div>
 
 <div class="scene-card" style="--c: #9a7a12">
 <h3>The Desert of Illusions</h3>
-<p>That's the Haunted Wasteland's name in Japanese, and Reprise makes it true. Some of the flagpoles that guide you across the sand are fake, and only the Lens of Truth shows which ones.</p>
+<p>That's the Haunted Wasteland's name in Japanese. Some of the guide flags across the sand are fake now, and the Lens of Truth shows which ones are real.</p>
 </div>
 
 <div class="gem" aria-hidden="true"><span></span><svg viewBox="0 0 16 28"><path d="M8 1 15 8v12l-7 7-7-7V8z" fill="#2f9b57" stroke="#1f1b16" stroke-width="1.5"/><path d="M8 5.5 11.5 9v10L8 22.5 4.5 19V9z" fill="#57c27e"/></svg><span></span></div>
@@ -340,36 +344,36 @@
 <div>
 <h3>From the data</h3>
 <ul>
-  <li>Medallion magic and six arrows</li>
-  <li>Flying around as Navi</li>
-  <li>Wind and Ice as the original medallions</li>
-  <li>Stones that drain and lock you in the future</li>
-  <li>Spirit before Shadow, as the menus order them</li>
-  <li>Child Link in Gerudo's Fortress</li>
-  <li>Fake flagpoles in the desert</li>
-  <li>The Hookshot as the water dungeon's prize</li>
+  <li>Medallion spells and all six magic arrows</li>
+  <li>Flying around directly as Navi</li>
+  <li>Wind and Ice restored as the original medallions</li>
+  <li>Drained Spiritual Stones that lock you in the future</li>
+  <li>Spirit ordered before Shadow, matching the internal tables</li>
+  <li>Child Link's infiltration of Gerudo's Fortress</li>
+  <li>Fake guide flags in the Haunted Wasteland</li>
+  <li>The Hookshot as the water dungeon's main item</li>
 </ul>
 </div>
 <div>
 <h3>New design</h3>
 <ul>
-  <li>The Wind, Ice and Light Temples themselves</li>
-  <li>The frozen lake and the thaw</li>
-  <li>Rauru's capture</li>
-  <li>How the Ice, Shadow and Light powers work</li>
-  <li>Dampé's Fairy Bow, and hanging the game's own unused drop-down ladder at the Wind Temple's door</li>
-  <li>Iron Boots in the Wind Temple</li>
-  <li>Freeing the carpenters as a kid</li>
-  <li>The Poacher's Saw as the Training Ground's prize</li>
+  <li>The Wind, Ice, and Light Temple layouts</li>
+  <li>Frozen Lake Hylia and the post-boss thaw</li>
+  <li>Rauru's capture in the Sacred Realm</li>
+  <li>Reworked mechanics for Ice, Shadow, and Light magic</li>
+  <li>Dampé awarding the Fairy Bow, plus the unused drop-down ladder at the Wind Temple entrance</li>
+  <li>Moving the Iron Boots into the Wind Temple</li>
+  <li>Rescuing the carpenters as Child Link</li>
+  <li>The Poacher's Saw as the Gerudo Training Ground prize</li>
 </ul>
 </div>
 </div>
 
-<p>The Ice Cavern is gone (folded into the Ice Temple), and so are shooting the sun and the Odd Potion errand.</p>
+<p>The Ice Cavern is folded into the Ice Temple, and shooting the sun and the Odd Potion errand are gone.</p>
 
 <h2>How it's built</h2>
 
-<p>It's a mod for Ship of Harkinian, the PC port built on the decompiled source, so it runs natively and you bring your own copy of the game. Before any of it ships, the full item route gets checked the way randomizers check their seeds, so there's no order of play that soft-locks you.</p>
+<p>Reprise is a mod for Ship of Harkinian, the PC port built on the Ocarina of Time decompilation, so it runs natively and you bring your own copy of the game. Before release I'm running the whole item route through the same kind of logic checks randomizers use, so you can't soft-lock yourself by playing in a weird order.</p>
 
 <div class="hearts" aria-hidden="true">
   <svg viewBox="0 0 26 24"><path d="M13 23 2 12A6.5 6.5 0 0 1 13 4a6.5 6.5 0 0 1 11 8z" fill="#c8102e" stroke="#1f1b16" stroke-width="1.5"/></svg>
@@ -378,12 +382,12 @@
 <section class="soon">
   <p class="kicker">In development</p>
   <h2>Coming soon</h2>
-  <p>Reprise is being built now. There's no release date yet. Progress and the release announcement will go up on Twitter first.</p>
+  <p>I'm building Reprise now. No release date yet, but progress and the release announcement will go up on Twitter first.</p>
   <a class="follow" href="https://x.com/Nintendrew_" target="_blank" rel="noopener">Follow @Nintendrew_</a>
 </section>
 
 <footer>
-<p>Sources: <a href="https://docs.google.com/spreadsheets/d/1ap1vGLApFWK4uv_O-LYImodi5z3CanUCSwPtHmLbrp4/edit">OoT iQue Investigation Spreadsheet</a>, <a href="https://github.com/zeldaret/oot">zeldaret/oot</a>, <a href="https://tcrf.net/The_Legend_of_Zelda:_Ocarina_of_Time">The Cutting Room Floor</a>, <a href="https://iwataasks.nintendo.com/interviews/3ds/zelda-ocarina-of-time/1/5/">Iwata Asks</a>.</p>
+<p>Sources: <a href="https://youtu.be/vusoGpkndDo">LiamSixx, "Why the Ice Arrows Accidentally Became Useless"</a>, <a href="https://docs.google.com/spreadsheets/d/1ap1vGLApFWK4uv_O-LYImodi5z3CanUCSwPtHmLbrp4/edit">OoT iQue Investigation Spreadsheet</a>, <a href="https://github.com/zeldaret/oot">zeldaret/oot</a>, <a href="https://tcrf.net/The_Legend_of_Zelda:_Ocarina_of_Time">The Cutting Room Floor</a>, <a href="https://iwataasks.nintendo.com/interviews/3ds/zelda-ocarina-of-time/1/5/">Iwata Asks</a>.</p>
 <p>A fan project. Not affiliated with or endorsed by Nintendo.</p>
 <p>© 2026 Nintendrew. All rights reserved.</p>
 </footer>
