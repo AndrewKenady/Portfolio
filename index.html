@@ -306,7 +306,7 @@
         <h2 class="win-h">Hello, visitor.</h2>
         <hr class="hr90">
         <p>I'm Drew — a software engineer in Austin, TX. I build <b>AI systems that a whole company uses every day</b>, end to end: architecture, model and data integration, evaluation, deployment, and the operations work that keeps them trustworthy. I've been shipping games in Unity and C# for <b>13+ years</b>, and I host <b>Nintendrew</b>, a game history channel with <b>350,000+ subscribers</b>.</p>
-        <p>These days I'm an <b>Advisor for Anthropic via HireArt</b>, evaluating AI model outputs and providing expert feedback to improve AI systems. Before that, as <b>Senior Software Engineer II, Applied AI at Pocket Worlds</b>, the studio behind the mobile social MMO Highrise (where I still support the platforms as a contractor), I designed and solely built the two AI platforms the company now runs on: a <b>source-grounded, agentic company assistant</b> with 140+ tools that cites its sources and holds every write to the live game behind human approval, and an <b>in-house generative art suite</b> that trains Highrise's visual style into custom image-edit LoRAs instead of prompting for it. In blind side-by-side votes, the art team picked it over the vendor tool it replaces on 4 of 5 production tools.</p>
+        <p>These days I'm an <b>Advisor for Anthropic via HireArt</b>, evaluating AI model outputs and providing expert feedback to improve AI systems. Before that, as <b>Senior Software Engineer II, Applied AI at Pocket Worlds</b>, the studio behind the mobile social MMO Highrise (where I still support the platforms as a contractor), I designed and solely built the two AI platforms the company now runs on: a <b>source-grounded, agentic company assistant</b> with 140+ tools that cites its sources and can stage changes to the live game for human approval, and an <b>in-house generative art suite</b> that trains Highrise's visual style into custom image-edit LoRAs instead of prompting for it. In blind side-by-side votes, the art team picked it over the vendor tool it replaces on 4 of 5 production tools.</p>
         <p>My working method is <b>agentic development</b>: I run coding agents in parallel and spend my own time on decomposition, review, and verification. That's how one engineer shipped a production assistant, a model training and evaluation pipeline, an agent that builds internal apps for non-engineers, and autonomous agent experiments in under a year, mostly in stacks I hadn't used before.</p>
         <p>On the games side: I co-created and shipped <b>C.A.R.L.</b> to PC and every major console, led development on <b>Draw a Stickman: EPIC 2</b>, and led engineering on Highrise's weekly live-service events. Off the clock, I've spent a decade making <b>Nintendrew</b> the internet's home for retro gaming deep dives, which taught me to explain technical ideas plainly. I also compose, edit, and do voiceover!</p>
         <p>Austin, TX. Two cats. One very complete N64 library. Make yourself at home — the guestbook is at the bottom.</p>
@@ -353,7 +353,7 @@
           </article>
 
           <article class="work-card">
-            <div class="wc-shot wc-diagram"><svg viewBox="0 0 320 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schematic of the company assistant: a question goes to an agent with 140+ tools over company data sources; it returns a cited answer, and any write to the live game passes a human approval gate first." font-family="'Courier New', Courier, monospace" font-weight="bold">
+            <div class="wc-shot wc-diagram"><svg viewBox="0 0 320 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schematic of the company assistant: a question goes to an agent with 140+ tools over company data sources; it returns a cited answer, and changes to the live game can be staged for human approval." font-family="'Courier New', Courier, monospace" font-weight="bold">
   <defs>
     <marker id="aa" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#00E5FF"/></marker>
     <marker id="ag" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#FFD34D"/></marker>
@@ -386,7 +386,7 @@
   </g>
   <!-- write path -->
   <path d="M138 104 V140" stroke="#FFD34D" stroke-width="1.5" stroke-dasharray="3 2" marker-end="url(#ag)"/>
-  <text x="143" y="125" font-size="7.5" fill="#FFD34D">WRITE?</text>
+  <text x="143" y="125" font-size="7.5" fill="#FFD34D">CAN STAGE</text>
   <rect x="88" y="142" width="100" height="24" fill="#241F33" stroke="#FFD34D" stroke-width="2"/>
   <text x="138" y="158" font-size="9" fill="#FFD34D" text-anchor="middle">HUMAN APPROVAL</text>
   <path d="M188 154 H218" stroke="#FFD34D" stroke-width="1.5" marker-end="url(#ag)"/>
@@ -397,7 +397,7 @@
             <div class="wc-body">
               <h3 class="wc-title">Company AI Assistant</h3>
               <div class="wc-meta">2025&ndash;now &middot; Sole Architect &amp; Engineer</div>
-              <p class="wc-notes">A source-grounded, agentic assistant Pocket Worlds uses every day across LiveOps, support, data, art, and leadership. 140+ tools over the data warehouse, Slack, Notion, GitHub, support tickets, Discord, Figma, and the game's admin systems. Every answer cited, every write to the live game human-approved. Runs scheduled reports and a weekly company digest, and serves other agents through an API and MCP. Python, FastAPI, Postgres, Claude on AWS Bedrock, about 10,000 tests.</p>
+              <p class="wc-notes">A source-grounded, agentic assistant Pocket Worlds uses every day across LiveOps, support, data, art, and leadership. 140+ tools over the data warehouse, Slack, Notion, GitHub, support tickets, Discord, Figma, and the game's admin systems. Every answer cited, and changes to the live game can be staged for human approval. Runs scheduled reports and a weekly company digest, and serves other agents through an API and MCP. Python, FastAPI, Postgres, Claude on AWS Bedrock, about 10,000 tests.</p>
               <a class="wc-link" href="thesis.html">&#128196; Read the thesis &rarr;</a>
             </div>
           </article>
@@ -607,7 +607,7 @@
             <p>Full-time through October 2026, continuing as a contractor supporting the AI platforms below.</p>
             <p>Sole architect, developer, and operator of the company's two main internal AI platforms, and of the agentic engineering practice behind them.</p>
             <ul class="rz-list">
-              <li><b>Company AI assistant:</b> agentic, source-grounded assistant used across LiveOps, support, data, art, and leadership. 140+ tools, cited answers, human approval on every product write, per-user data isolation. Runs scheduled briefs, a weekly company digest, daily live-event health checks, and a support mode; serves other agents through MCP and a REST API. Python, FastAPI, Postgres, Claude on AWS Bedrock, about 10,000 automated tests.</li>
+              <li><b>Company AI assistant:</b> agentic, source-grounded assistant used across LiveOps, support, data, art, and leadership. 140+ tools, cited answers, changes to the live game that can be staged for human approval, and per-user data isolation. Runs scheduled briefs, a weekly company digest, daily live-event health checks, and a support mode; serves other agents through MCP and a REST API. Python, FastAPI, Postgres, Claude on AWS Bedrock, about 10,000 automated tests.</li>
               <li><b>Generative art suite:</b> in-house replacement for a third-party AI art vendor. Trained custom image-edit LoRAs on curated in-house datasets and ran blind side-by-side evaluations with the art team as judges: the suite won the final round 65/35 and 4 of 5 production tools. 40+ users, 2,000+ generations a week.</li>
               <li><b>Internal tools:</b> a self-serve app builder on Anthropic's Managed Agents that turns a plain-language request into a built, tested, and deployed admin panel tool, plus hand-built React micro-apps that automate LiveOps work like monthly creator compensation and event release preflight checks.</li>
               <li><b>Agent R&amp;D:</b> an autonomous loop that scouts trends, then builds, tests, and publishes game worlds (it shipped its first worlds to the live game), and a Unity agent that reproduces client bugs and opens draft PRs with before/after proof.</li>
